@@ -1,0 +1,171 @@
+{
+  "schema": "dx2-engine-static-function-ledger-v1",
+  "image": "DX2Main.exe",
+  "image_sha256": "f31db8c8d5c6ce33a4d8f4e0025e246dd3823026518f01f8bfa731a38f446692",
+  "image_base": "0x00400000",
+  "address_convention": "preferred VA, end exclusive",
+  "direct_call_count_method": "objdump linear disassembly; not complete CFG or indirect xrefs",
+  "original_runtime_verified": false,
+  "functions": [
+    {
+      "va": "0x0045FFD0",
+      "end": "0x004601E6",
+      "sha256": "93b921edb7f31c934b216ae5da36589f29550529f1ee265236dd72c0baea5462",
+      "direct_call_sites": 3,
+      "research_label": "level_graph_transfer",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0045EFF0",
+      "end": "0x0045F01C",
+      "sha256": "b7d7e9b1a2b82d9ab5f36a58dced9308a18f569fefabc2e55ffc6aea63c07841",
+      "direct_call_sites": 1,
+      "research_label": "graph_save_polygon_records",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0045F020",
+      "end": "0x0045F04C",
+      "sha256": "7f74205b2ace352cee0f9a7309770a329646c4d8b156c3fa38987d6493a3c943",
+      "direct_call_sites": 1,
+      "research_label": "graph_save_edge_records",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0045F050",
+      "end": "0x0045F0B3",
+      "sha256": "3d6fca7eb0bef43ae41b9cb9f4d0ac233f3bb0115125f94d256854bf5bddbe3e",
+      "direct_call_sites": 1,
+      "research_label": "graph_save_edge_owners",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0045F0C0",
+      "end": "0x0045F145",
+      "sha256": "aba7527bee2690f19fce0ea6b7f783c760000a93761f33898e9c4f8b02fb3120",
+      "direct_call_sites": 1,
+      "research_label": "graph_load_polygon_edges",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0045F150",
+      "end": "0x0045F1BB",
+      "sha256": "390a0ca84452ea5ee9ae4942326cdb80d52ab1b5fb9e57d22b27598fb06f82d7",
+      "direct_call_sites": 1,
+      "research_label": "graph_load_edge_owners",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0045F390",
+      "end": "0x0045F48B",
+      "sha256": "415312f13c251f2b0945e868950c9f024aa851110c1e575296f886723784b49b",
+      "direct_call_sites": 1,
+      "research_label": "graph_load_polygon_records",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0045F490",
+      "end": "0x0045F57B",
+      "sha256": "602118337b9728b9a5c6e879391615109c0769e11242460c935ea7e4cef9347a",
+      "direct_call_sites": 1,
+      "research_label": "graph_load_edge_records",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0045F950",
+      "end": "0x0045FA69",
+      "sha256": "a575dc011ca504e3396d89387cb583bd936de81312ea3084dabf3978ca3f7f92",
+      "direct_call_sites": 1,
+      "research_label": "graph_save_polygon_edges",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0049AD30",
+      "end": "0x0049AE00",
+      "sha256": "5a926cb472ba1b28e5d0e255446d5cd3959fa0103faaf73d289bfb3df1c4200c",
+      "direct_call_sites": 1,
+      "research_label": "graph_polygon_save",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0049AF40",
+      "end": "0x0049B046",
+      "sha256": "d3cd4dd3c3f107c2cc5e15ef62d284820fccfc7b25d54d7361f304c20fceafcc",
+      "direct_call_sites": 1,
+      "research_label": "graph_polygon_load_constructor",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0045EE80",
+      "end": "0x0045EF3A",
+      "sha256": "67acdff00fe7907721a21c0ac8bf54ed00928ba6d947645a0bb95483bd601ced",
+      "direct_call_sites": 2,
+      "research_label": "graph_edge_transfer",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005EA0E0",
+      "end": "0x005EA113",
+      "sha256": "0850b78cb9ae48228a314d35b1014edc5b56112e720fd8b6cf144509a046b0c1",
+      "direct_call_sites": 185,
+      "research_label": "archive_transfer_three_words",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x006068E0",
+      "end": "0x00606A82",
+      "sha256": "904eb4c7ab53035b6804d9c64af48b4661795b2faed4cc310c57464c225cada9",
+      "direct_call_sites": 1,
+      "research_label": "level_base_serialization_candidate",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x006CCE70",
+      "end": "0x006CCEDB",
+      "sha256": "caac1d12850b76f2141c066048c2e3c86ce1eced321ead88eb5e215b70b606cd",
+      "direct_call_sites": 1,
+      "research_label": "furl_serialization_candidate",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x00606C50",
+      "end": "0x00607694",
+      "sha256": "d6d2bd4049b9a96e9bb0680b6a99d706f10c33c096db81037897e87dbdb18a12",
+      "direct_call_sites": 0,
+      "research_label": "ulevel_serialize_candidate",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    }
+  ]
+}
