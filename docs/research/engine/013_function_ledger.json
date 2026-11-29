@@ -3,7 +3,7 @@
   "image": "DX2Main.exe",
   "image_sha256": "f31db8c8d5c6ce33a4d8f4e0025e246dd3823026518f01f8bfa731a38f446692",
   "image_base": "0x00400000",
-  "address_convention": "preferred VA, end exclusive; spans may include alignment or partial final instruction as labeled",
+  "address_convention": "preferred VA, end exclusive",
   "original_runtime_verified": false,
   "functions": [
     {
@@ -17,9 +17,9 @@
     },
     {
       "va": "0x005CD630",
-      "end": "0x005CD808",
-      "sha256": "4a745024e5ec2f873b1e48dc9dd1f8a599e32e6b21e6427f21da494f685f5c68",
-      "research_label": "auxiliary_property_walk_span_including_alignment_byte",
+      "end": "0x005CD807",
+      "sha256": "2c88b8a41fee9ddf21e6b614e2f440e2151bf9af9ad7a9d771d0b7a3890af74e",
+      "research_label": "auxiliary_property_walk",
       "original_name_verified": false,
       "evidence": "native virtual dispatch and static disassembly",
       "runtime_verified": false
@@ -53,18 +53,18 @@
     },
     {
       "va": "0x005D19D0",
-      "end": "0x005D1AC4",
-      "sha256": "115d67f81de5bf96aaed870799804af43c697df39fe6b5ae59bfac37b88599d0",
-      "research_label": "sized_value_transfer_span_partial_end",
+      "end": "0x005D1AC6",
+      "sha256": "4cb116e2f1ad21458dff315308b746b3d7238ad8a70b22cdec010fbacbbe3f2e",
+      "research_label": "sized_value_transfer",
       "original_name_verified": false,
       "evidence": "native virtual dispatch and static disassembly",
       "runtime_verified": false
     },
     {
       "va": "0x005D1F30",
-      "end": "0x005D2060",
-      "sha256": "d561c8ca0b22576537479bb561a51bd4385ba9041691a80c32f446b3d65538c4",
-      "research_label": "int_compatibility_transfer_span_with_alignment",
+      "end": "0x005D205F",
+      "sha256": "9555148653be4b8384da19b638b3e3b8514b2fbdf8b1821c5522efbd67d7a61d",
+      "research_label": "int_compatibility_transfer",
       "original_name_verified": false,
       "evidence": "native virtual dispatch and static disassembly",
       "runtime_verified": false

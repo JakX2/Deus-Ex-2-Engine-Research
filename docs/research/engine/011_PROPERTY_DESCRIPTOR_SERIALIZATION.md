@@ -18,13 +18,14 @@ value, and establishes the reference to an array's inner property.
 | 005EB150..005EB3EC | Version-dependent auxiliary object reference list |
 
 The UObject path also invokes a class virtual +9C. In the loading path
-at 005CD6BB it reaches 005C9D80, whose first transfer is a four-byte count;
-zero takes the early exit. The separate 005EB150 path, reached from
+at 005CD6BB it reaches 005C9D80, whose first transfer is a four-byte word;
+zero takes the early exit. [Pass 013](013_AUXILIARY_PROPERTY_SERIALIZATION.md)
+identifies this word as a numeric property ID, not a count. The separate 005EB150 path, reached from
 UObject::Serialize, transfers another four-byte count in the observed
 modern loading branch and invokes the object-reference archive slot per
 entry. These are candidate sources of the eight zero bytes following the
-empty tagged-property stream in every tested descriptor. The nonempty
-first-list payload and exception cases are not reconstructed.
+empty tagged-property stream in every tested descriptor. Pass 013 reconstructs the observed nonempty modern property-record sequence;
+this pass's original descriptor audit is intentionally limited to empty lists.
 
 ## Base descriptor wire layout
 
