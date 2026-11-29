@@ -1,0 +1,82 @@
+{
+  "schema": "dx2-engine-static-function-ledger-v1",
+  "image": "DX2Main.exe",
+  "image_sha256": "f31db8c8d5c6ce33a4d8f4e0025e246dd3823026518f01f8bfa731a38f446692",
+  "image_base": "0x00400000",
+  "address_convention": "preferred VA, end exclusive",
+  "original_runtime_verified": false,
+  "functions": [
+    {
+      "va": "0x005C97D0",
+      "end": "0x005C97F9",
+      "sha256": "eb0807d39e631922bb8e7c43cd551d25cc447487f5a5e3249c09b9ed30752b9a",
+      "research_label": "field_descriptor_transfer",
+      "original_name_verified": false,
+      "evidence": "static disassembly and descriptor wire corroboration",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D1650",
+      "end": "0x005D174D",
+      "sha256": "451efd40c1ce044638efaf25a1778af15a9b0d4a2c1ed439b01380a380bf2cfa",
+      "research_label": "base_property_descriptor_transfer",
+      "original_name_verified": false,
+      "evidence": "static disassembly and descriptor wire corroboration",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D1D90",
+      "end": "0x005D1DAE",
+      "sha256": "7d5158ca87bf7c3b8a6a076748509e8d3a856e93f1ca78d4c33373286702f0a8",
+      "research_label": "one_reference_property_descriptor_transfer",
+      "original_name_verified": false,
+      "evidence": "static disassembly and descriptor wire corroboration",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D2090",
+      "end": "0x005D20BE",
+      "sha256": "25666fe6f99c3f9aa85551209d6496a3259eb31e1c2fa9220d7c21c613bb21c4",
+      "research_label": "bool_descriptor_transfer",
+      "original_name_verified": false,
+      "evidence": "static disassembly and descriptor wire corroboration",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D25A0",
+      "end": "0x005D25C9",
+      "sha256": "f1a1d597704a8802a7416d51bc97fb08c9879fc6f4da5c7d70a60706231f0c50",
+      "research_label": "class_descriptor_transfer",
+      "original_name_verified": false,
+      "evidence": "static disassembly and descriptor wire corroboration",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D2730",
+      "end": "0x005D2735",
+      "sha256": "fc4da6b44b33e86c613d027561c7d5c6d34e28cb7ecf8a2bda315be37795c21e",
+      "research_label": "str_descriptor_tail_jump",
+      "original_name_verified": false,
+      "evidence": "static disassembly and descriptor wire corroboration",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D2DA0",
+      "end": "0x005D2DC9",
+      "sha256": "55c6e77f0b74eecb0cf7303eab29ad2f89fa119d2aed5816bf02451c7d4a6c4f",
+      "research_label": "map_descriptor_transfer",
+      "original_name_verified": false,
+      "evidence": "static disassembly and descriptor wire corroboration",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005EB150",
+      "end": "0x005EB3EC",
+      "sha256": "ce4c53d7391b678c18b615519037edbe3b244ed620426575ab336285791a4bac",
+      "research_label": "auxiliary_reference_list_transfer",
+      "original_name_verified": false,
+      "evidence": "static disassembly and descriptor wire corroboration",
+      "runtime_verified": false
+    }
+  ]
+}
