@@ -1,0 +1,91 @@
+{
+  "schema": "dx2-engine-static-function-ledger-v1",
+  "image": "DX2Main.exe",
+  "image_sha256": "f31db8c8d5c6ce33a4d8f4e0025e246dd3823026518f01f8bfa731a38f446692",
+  "image_base": "0x00400000",
+  "address_convention": "preferred VA, end exclusive",
+  "direct_call_count_method": "objdump linear disassembly; excludes virtual and indirect calls",
+  "original_runtime_verified": false,
+  "functions": [
+    {
+      "va": "0x00866990",
+      "end": "0x008669DA",
+      "sha256": "8c94a4bbe5b59a67aaf5706ea22a4190424fcbc68d4fe9123f9a0f97d04a0763",
+      "direct_call_sites": 1,
+      "research_label": "global_reader_open_status",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x008669E0",
+      "end": "0x00866A71",
+      "sha256": "2cbe0ab869f5a352d9ca07393858650e2c88d7ff8907282942eb3adf5e1fd0ac",
+      "direct_call_sites": 9,
+      "research_label": "global_resource_info_by_type",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x00866A80",
+      "end": "0x00866B0C",
+      "sha256": "143947eb8041b7b677353cd1a8b329f7cb81708f04b0f239acde2159532b98ff",
+      "direct_call_sites": 1,
+      "research_label": "global_resource_info_wildcard",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x00866B10",
+      "end": "0x00866BB7",
+      "sha256": "edd04d0728d73d6808a3c0751eea3a6ec075a4573e04191c2a139a2749f50a03",
+      "direct_call_sites": 1,
+      "research_label": "global_reader_close_accumulate",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x00866BC0",
+      "end": "0x00866C3A",
+      "sha256": "223c4406c3e54d4c1c102f411bf0080e627ad015412c1e42ff7661b1e8de26a0",
+      "direct_call_sites": 123,
+      "research_label": "global_next_part_view",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x00866C40",
+      "end": "0x00866D29",
+      "sha256": "c2fd9244ec297ae1473c209ff9a0b67ec0dfc6103ced8c7d791ee923afa8a520",
+      "direct_call_sites": 1,
+      "research_label": "global_resource_reader_status",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0084CA10",
+      "end": "0x0084CA16",
+      "sha256": "2754ca6cf45c835aba50cb86d7d6fc08ba9e8664161ed15ce71f1ee13a4b0126",
+      "direct_call_sites": 110,
+      "research_label": "global_resource_manager_get",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x0084CB30",
+      "end": "0x0084CBCC",
+      "sha256": "cf351f778a0a7f05ffb085612dd4147eff49ea9f39cedb4aa266d8809c4480e8",
+      "direct_call_sites": 0,
+      "research_label": "resource_manager_type_load",
+      "original_name_verified": false,
+      "evidence": "static_disassembly",
+      "runtime_verified": false
+    }
+  ]
+}
