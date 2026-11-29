@@ -1,0 +1,41 @@
+{
+  "schema": "dx2-engine-static-function-ledger-v1",
+  "image": "DX2Main.exe",
+  "image_sha256": "f31db8c8d5c6ce33a4d8f4e0025e246dd3823026518f01f8bfa731a38f446692",
+  "image_base": "0x00400000",
+  "address_convention": "preferred VA, end exclusive",
+  "direct_call_count_method": "objdump linear disassembly; not complete CFG or indirect xrefs",
+  "original_runtime_verified": false,
+  "functions": [
+    {
+      "va": "0x005E9A80",
+      "end": "0x005E9C68",
+      "sha256": "b0a31e167a699e615883a14c552d2b53d7db47fd9d7b92903fe2a9c1c1d76498",
+      "direct_call_sites": 0,
+      "research_label": "uobject_goto_state_candidate",
+      "original_name_verified": false,
+      "evidence": "uobject_vtable_slot_stateframe_mutation_and_cross_title_exact_span_corroboration",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005F2210",
+      "end": "0x005F223C",
+      "sha256": "696e70fefc1dc443c6649186fb02d852a178ce12750650de532ff7b757f7ba52",
+      "direct_call_sites": 2,
+      "research_label": "fframe_constructor",
+      "original_name_verified": false,
+      "evidence": "field_initialization_signature_and_cross_title_exact_span_corroboration",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005F2260",
+      "end": "0x005F22AA",
+      "sha256": "dc0795aca4e54c34c3b1c0a20f14ff9a60e6996d250daf5efd8245ebd4593ea2",
+      "direct_call_sites": 2,
+      "research_label": "fstateframe_constructor_candidate",
+      "original_name_verified": false,
+      "evidence": "uobject_serialize_allocation_frame_layout_state_fields_and_corpus_validation",
+      "runtime_verified": false
+    }
+  ]
+}
