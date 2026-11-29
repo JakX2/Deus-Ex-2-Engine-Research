@@ -67,6 +67,7 @@ def read_descriptor(data, start, end, names, kind, licensee, nimports, nexports)
 @dataclass(frozen=True)
 class Export:
     class_ref: int
+    super_ref: int
     outer: int
     name: int
     flags: int
@@ -120,13 +121,13 @@ def read_tables(data):
     exports = []
     for _ in range(ne):
         cls = check_ref(r.ci())
-        check_ref(r.ci())  # super
+        super_ref = check_ref(r.ci())
         outer = check_ref(r.i32())
         name, flags, size = name_index(), r.u32(), r.ci()
         offset = r.ci() if size else 0
         if size < 0 or offset < 0 or offset + size > len(data):
             raise ValueError("export span outside package")
-        exports.append(Export(cls, outer, name, flags, size, offset))
+        exports.append(Export(cls, super_ref, outer, name, flags, size, offset))
     return licensee, names, imports, exports
 
 
