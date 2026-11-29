@@ -1,0 +1,109 @@
+{
+  "schema": "dx2-engine-static-function-ledger-v1",
+  "image": "DX2Main.exe",
+  "image_sha256": "f31db8c8d5c6ce33a4d8f4e0025e246dd3823026518f01f8bfa731a38f446692",
+  "image_base": "0x00400000",
+  "address_convention": "preferred VA, end exclusive",
+  "original_runtime_verified": false,
+  "functions": [
+    {
+      "va": "0x005D1D70",
+      "end": "0x005D1D83",
+      "sha256": "4c1f47f7881bd4f647e2009b7e66f6dda2b0369fbfe7b05f8ed491bd3cdda8f8",
+      "research_label": "byte_value_transfer",
+      "original_name_verified": false,
+      "evidence": "native class registration, vtable, static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D2280",
+      "end": "0x005D22C8",
+      "sha256": "eddac06ae10ec228a99e478a14d480fcfe04fd443a661b1ad8f7750bfe87ad66",
+      "research_label": "untagged_bool_value_transfer",
+      "original_name_verified": false,
+      "evidence": "native class registration, vtable, static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D2370",
+      "end": "0x005D2383",
+      "sha256": "49505a6a55f11752b9b365410cebbd2579f8ac38802373bb17dd12fee4dc0e82",
+      "research_label": "four_byte_value_transfer",
+      "original_name_verified": false,
+      "evidence": "native class registration, vtable, static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D2580",
+      "end": "0x005D2591",
+      "sha256": "4c6565fabe1e11d98b59cb19d8c0b3db42a2458523520cda4746bfe96fec58e6",
+      "research_label": "object_value_transfer",
+      "original_name_verified": false,
+      "evidence": "native class registration, vtable, static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D25F0",
+      "end": "0x005D2601",
+      "sha256": "29ea94c96ead47f8d349f244a85cd6c40475b613948470e6e4bf359ee99bcad0",
+      "research_label": "name_value_transfer",
+      "original_name_verified": false,
+      "evidence": "native class registration, vtable, static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D2710",
+      "end": "0x005D2725",
+      "sha256": "ff3decd5bac132dba7918a231d5084b4e96e721c62e448484ad504d99c9e4b95",
+      "research_label": "str_value_transfer",
+      "original_name_verified": false,
+      "evidence": "native class registration, vtable, static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D29C0",
+      "end": "0x005D2A36",
+      "sha256": "96e314c93e016130885b6b61d10e9e1ff1ccf9dc360081ce07d325af5a87fc83",
+      "research_label": "array_value_transfer",
+      "original_name_verified": false,
+      "evidence": "native class registration, vtable, static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D2E50",
+      "end": "0x005D2F5E",
+      "sha256": "2a3cdd04679fbbf8635b5b438dc20ee8b92a31bc03033affb789bf7293fc3e5c",
+      "research_label": "struct_value_transfer",
+      "original_name_verified": false,
+      "evidence": "native class registration, vtable, static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D1860",
+      "end": "0x005D1867",
+      "sha256": "a66ab4bac467ac43073a27b06b5c3f478e2a34f39b1a6a39b7897a8304240a75",
+      "research_label": "property_type_id_from_class_name",
+      "original_name_verified": false,
+      "evidence": "native class registration, vtable, static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D3290",
+      "end": "0x005D3293",
+      "sha256": "e30d8aed71180a520ca2ad30a7ecc3f7f91cd43c1eb22d9d905450ae8d88a78f",
+      "research_label": "class_property_type_id_override",
+      "original_name_verified": false,
+      "evidence": "native class registration, vtable, static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x006A2390",
+      "end": "0x006A2393",
+      "sha256": "1d10894625976bca9d8906f3ecf1e766b94e9219ec3bf1c30e02feea5e18e45a",
+      "research_label": "shared_noop_two_argument_stub",
+      "original_name_verified": false,
+      "evidence": "native class registration, vtable, static disassembly",
+      "runtime_verified": false
+    }
+  ]
+}
