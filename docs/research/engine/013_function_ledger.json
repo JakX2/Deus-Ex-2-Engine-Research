@@ -1,0 +1,118 @@
+{
+  "schema": "dx2-engine-static-function-ledger-v1",
+  "image": "DX2Main.exe",
+  "image_sha256": "f31db8c8d5c6ce33a4d8f4e0025e246dd3823026518f01f8bfa731a38f446692",
+  "image_base": "0x00400000",
+  "address_convention": "preferred VA, end exclusive; spans may include alignment or partial final instruction as labeled",
+  "original_runtime_verified": false,
+  "functions": [
+    {
+      "va": "0x005C9D80",
+      "end": "0x005CA01D",
+      "sha256": "170eb7fea59553055e5ee0b02da7dac37896e75df8a2432113af126648370e02",
+      "research_label": "numeric_id_record_serializer",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005CD630",
+      "end": "0x005CD808",
+      "sha256": "4a745024e5ec2f873b1e48dc9dd1f8a599e32e6b21e6427f21da494f685f5c68",
+      "research_label": "auxiliary_property_walk_span_including_alignment_byte",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D1550",
+      "end": "0x005D1593",
+      "sha256": "99b77a87d31bec511ea489aae2d17860aebb40103705db58dd31463fd979c00e",
+      "research_label": "skip_sized_values",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D1950",
+      "end": "0x005D1956",
+      "sha256": "0f0ecd0382643f797a4422705b7154316b34e6a35d2f3edabe4c63253720ec3c",
+      "research_label": "identifier_ignored_bit_mask",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D1960",
+      "end": "0x005D19CD",
+      "sha256": "d8d0dae4ecf4cd97fc5a8b59307c13d438456c49e613669cd490f501e3c7b045",
+      "research_label": "auxiliary_value_dispatch",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D19D0",
+      "end": "0x005D1AC4",
+      "sha256": "115d67f81de5bf96aaed870799804af43c697df39fe6b5ae59bfac37b88599d0",
+      "research_label": "sized_value_transfer_span_partial_end",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D1F30",
+      "end": "0x005D2060",
+      "sha256": "d561c8ca0b22576537479bb561a51bd4385ba9041691a80c32f446b3d65538c4",
+      "research_label": "int_compatibility_transfer_span_with_alignment",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D2060",
+      "end": "0x005D2065",
+      "sha256": "fd6f727337b0d30127b6baa9606fcb6c43ba58761a911f3c945c5732f401928b",
+      "research_label": "sized_transfer_tail_jump",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D2430",
+      "end": "0x005D255B",
+      "sha256": "e9a4eaafb24e64f4562e9c9402dbc9816bf66744ffc960149fbb7ba7830e1a34",
+      "research_label": "float_compatibility_transfer",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D8020",
+      "end": "0x005D81CA",
+      "sha256": "59754bf516f54d3db2806b3779bb36c224cbd4b94b85377d6b8b97f4c6068b64",
+      "research_label": "native_property_id_registry_population",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D81D0",
+      "end": "0x005D8209",
+      "sha256": "196c3832187c944d5743d5f56c34f8cc88f904b98298bfc15406ed6df4a8cf28",
+      "research_label": "native_property_id_lookup",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    },
+    {
+      "va": "0x005D8260",
+      "end": "0x005D8316",
+      "sha256": "ded2352249fbc298cad9ca9a2e0634cb2ef5711a3cbae282075dae597f20e568",
+      "research_label": "lazy_property_registry_getter",
+      "original_name_verified": false,
+      "evidence": "native virtual dispatch and static disassembly",
+      "runtime_verified": false
+    }
+  ]
+}
