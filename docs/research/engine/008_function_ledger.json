@@ -1,0 +1,22 @@
+{
+  "schema": "dx2-engine-static-function-ledger-v1",
+  "image": "DX2Main.exe",
+  "image_sha256": "f31db8c8d5c6ce33a4d8f4e0025e246dd3823026518f01f8bfa731a38f446692",
+  "image_base": "0x00400000",
+  "address_convention": "preferred VA, end exclusive",
+  "direct_call_count_method": "objdump linear disassembly; not complete CFG or indirect xrefs",
+  "original_runtime_verified": false,
+  "functions": [
+    {"va":"0x00401090","end":"0x004010B6","sha256":"7091cdb0ce3dad7080c95043fc859a2b2b199dafb9638a10aad53cb30be3020b","direct_call_sites":11,"research_label":"uclass_static_class_lazy_getter_candidate","original_name_verified":false,"evidence":"static_disassembly_vtable_registration_and_cross_title_corroboration","runtime_verified":false},
+    {"va":"0x005BFE50","end":"0x005C02AD","sha256":"24652048c2abd327a4fe9534c31355397854440eca38fa1d039eccd8032a3f59","direct_call_sites":31,"research_label":"uobject_serialize_candidate","original_name_verified":false,"evidence":"static_disassembly_vtable_and_parent_serializer_calls","runtime_verified":false},
+    {"va":"0x005C9A50","end":"0x005C9CED","sha256":"c574327e5a9237591f432afdb624db0c589f4ccaf5c4083aaab3961d810a9698","direct_call_sites":2,"research_label":"property_tag_header_transfer_with_tables","original_name_verified":false,"evidence":"static_disassembly_and_original_package_audit","runtime_verified":false},
+    {"va":"0x005C9CF0","end":"0x005C9D74","sha256":"88564b030627f59b212da7281eeed20af75dbd4d2ecb2213f5d587f5bae9e4dd","direct_call_sites":3,"research_label":"tagged_property_value_transfer","original_name_verified":false,"evidence":"static_disassembly_and_property_virtual_dispatch","runtime_verified":false},
+    {"va":"0x005CAEF0","end":"0x005CB06C","sha256":"ad16a8b2a18d6a57cc09ab387795670861793667b61fdcd25eff27c9d4610fa5","direct_call_sites":1,"research_label":"property_tag_construct_candidate","original_name_verified":false,"evidence":"static_disassembly_save_path","runtime_verified":false},
+    {"va":"0x005CB1C0","end":"0x005CB253","sha256":"5cd7a624f3fc703b98af795b4cea693ee04c41ae6c33d81ad6a4dfec7efe311c","direct_call_sites":0,"research_label":"serialize_bin_candidate","original_name_verified":false,"evidence":"uclass_virtual_dispatch_and_property_walk","runtime_verified":false},
+    {"va":"0x005CB260","end":"0x005CB65C","sha256":"b474ef9feb8442a06df226ff6edca941b65c11972f373a35316d1a896e1eaa34","direct_call_sites":0,"research_label":"serialize_tagged_properties_candidate","original_name_verified":false,"evidence":"uclass_virtual_dispatch_tag_codec_and_original_package_audit","runtime_verified":false},
+    {"va":"0x005CC730","end":"0x005CC8AC","sha256":"46c9ab2dafcb326adea31c4d81beb6f8fa14a982d474b3cc3094190941fe17a6","direct_call_sites":267,"research_label":"uclass_constructor_candidate","original_name_verified":false,"evidence":"uclass_diagnostics_vtable_and_native_size","runtime_verified":false},
+    {"va":"0x005CCF10","end":"0x005CD1E5","sha256":"03c3ed1258c20184dc42f4d0c84d4c602fe5dd2d61b39024b1f77cea2ba9509f","direct_call_sites":0,"research_label":"uclass_serialize","original_name_verified":false,"evidence":"uclass_vtable_static_behavior_and_cross_title_exact_span_corroboration","runtime_verified":false},
+    {"va":"0x005CD1F0","end":"0x005CD2C8","sha256":"a42f1d50416de7cbf0cbad2ca368dd5a4b48a23a3e12c3ac0dae8746cdbd44cc","direct_call_sites":638,"research_label":"uclass_private_static_descriptor_construct_candidate","original_name_verified":false,"evidence":"native_class_name_size_constructor_and_global_usage","runtime_verified":false},
+    {"va":"0x005CD460","end":"0x005CD514","sha256":"6a406ada34ea36b573c6e44b6859e7f5a9859960e77c60c17b65d97508461f08","direct_call_sites":638,"research_label":"uclass_private_static_initialize_candidate","original_name_verified":false,"evidence":"self_class_assignment_layout_and_cross_title_exact_span_corroboration","runtime_verified":false}
+  ]
+}
